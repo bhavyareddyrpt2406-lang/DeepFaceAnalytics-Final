@@ -1,0 +1,18 @@
+Timestamp,Emotion,Attention,Confusion,Eye Direction,Head Direction,Status,Blink Count
+20:21:15,Unknown,0,0,Unknown,No Face,Away,0
+20:21:16,Neutral,100,80,Looking Left,Looking Straight,Focused,0
+20:21:17,Neutral,92,80,Center,Looking Right,Focused,0
+20:21:18,Neutral,100,100,Center,Looking Straight,Focused,0
+20:21:19,Neutral,100,100,Center,Looking Straight,Focused,0
+20:21:20,Neutral,100,100,Center,Looking Straight,Focused,0
+20:21:21,Neutral,100,100,Center,Looking Straight,Focused,0
+20:21:22,Neutral,92,60,Looking Right,Looking Left,Focused,0
+20:21:23,Neutral,92,60,Looking Left,Looking Right,Focused,0
+20:21:24,Neutral,100,80,Looking Right,Looking Straight,Focused,0
+20:21:25,Neutral,100,100,Center,Looking Straight,Focused,0
+20:21:26,Neutral,92,80,Center,Looking Right,Focused,0
+20:21:27,Neutral,92,80,Center,Looking Right,Focused,0
+20:21:28,Neutral,92,80,Center,Looking Right,Focused,0
+20:21:29,Neutral,92,60,Looking Left,Looking Right,Focused,0
+20:21:30,Neutral,92,60,Looking Left,Looking Right,Focused,0
+20:21:32,Neutral,92,80,Center,Looking Right,Focused,0
